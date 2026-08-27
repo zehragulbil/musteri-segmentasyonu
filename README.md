@@ -57,6 +57,4 @@ K-means (k=5) + PCA (2 bileşen, açıklanan varyans ~%77.6) ile 5 net müşteri
 - **Küme 4 — Hedef / VIP** (Yaş ~32, Gelir ~91k, Harcama ~83): En değerli segment. Öneri: sadakat programı, öncelikli erişim, kişiye özel hizmetle elde tutma önceliği.
 - **Küme 5 — Dürtüsel Harcayıcı** (Yaş ~25, Gelir ~28k, Harcama ~74): Düşük gelir, yüksek harcama — riskli bir profil. Öneri: taksit/esnek ödeme seçenekleri, trend ve sosyal medya odaklı kampanyalar.
 
-## Notlar
 
-Proje Listesi'ndeki kurala uy: bu projeyi bitirip README'yi doldurmadan, görselleri eklemeden ve GitHub'a yüklemeden bir sonraki projeye geçme.
