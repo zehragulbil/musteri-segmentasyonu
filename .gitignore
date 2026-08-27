@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Ham veri genelde repoya değil .gitignore'a girer (Kaggle lisansına göre değişebilir)
+data/*.csv
+!data/README.md
